@@ -1,0 +1,8 @@
+# real config (config.example.json is the committed template)
+config.json
+
+# runtime data: SQLite db, PCGW cache, PresentMon captures
+frameseer_data/
+
+__pycache__/
+*.pyc

@@ -1,0 +1,14 @@
+[project]
+name = "frameseer"
+version = "0.1.0"
+description = "Game performance advisor for Windows: hardware-aware settings recommendations, PresentMon frametime measurement, honest learning loop. Pure stdlib."
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Gabriel Baker" }]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+# E702: the codebase deliberately uses compact `a; b` scanner/parser lines.
+ignore = ["E702"]

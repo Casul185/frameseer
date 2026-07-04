@@ -1,0 +1,10 @@
+{
+  "node_name": "my-gaming-pc",
+  "data_dir": "",
+  "presentmon_path": "",
+  "telemetry": {
+    "enabled": false,
+    "endpoint": "",
+    "token": ""
+  }
+}
