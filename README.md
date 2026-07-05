@@ -1,5 +1,7 @@
 # Frameseer
 
+[![CI](https://github.com/casul185/frameseer/actions/workflows/ci.yml/badge.svg)](https://github.com/casul185/frameseer/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/casul185/frameseer)](https://github.com/casul185/frameseer/releases) ![License](https://img.shields.io/github/license/casul185/frameseer)
+
 A game performance advisor for Windows, in pure-stdlib Python. Frameseer reads *your* actual hardware, pulls per-game facts from PCGamingWiki, and recommends graphics settings with a one-line rationale for every setting. Then she measures real frametimes with PresentMon, and refines her advice from what actually happened — refusing to call anything a win that's inside the noise floor.
 
 Zero pip dependencies. ~2,400 lines of `winreg` + CIM + `sqlite3` + standard library.
@@ -105,3 +107,7 @@ If this project is useful to you, you can support it at [ko-fi.com/casul185](htt
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Related
+
+GPU VRAM is read via a sibling project — [**amd-vram-detection**](https://github.com/casul185/amd-vram-detection) — which works around the WMI 4 GB cap.
