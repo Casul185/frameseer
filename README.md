@@ -100,6 +100,12 @@ python -m frameseer show 1091500             # profile + session history + pendi
 * Windows 10/11. PresentMon (bundled with AMD Adrenalin; or point `presentmon_path` at any PresentMon build).
 * Python ≥ 3.8 (syntactic minimum, verified with `vermin`; developed and run on 3.11+). No packages — stdlib only.
 
+## Staying up to date
+
+To be notified of new releases, **Watch** this repo on GitHub → the **Custom** dropdown → check **Releases**. The full list lives at [github.com/casul185/frameseer/releases](https://github.com/casul185/frameseer/releases).
+
+Frameseer also checks for updates herself: on an interactive run, at most **once per 24h**, she makes a best-effort call to GitHub and, if a newer release exists, prints a single one-line notice to stderr. She never auto-updates and never nags. To disable this entirely, set `FRAMESEER_NO_UPDATE_CHECK=1` in your environment.
+
 ## Support
 
 If this project is useful to you, you can support it at [ko-fi.com/casul185](https://ko-fi.com/casul185).

@@ -19,6 +19,8 @@ jobs:
         run: |
           pip install ruff
           ruff check .
+      - name: Update-check regression
+        run: python tests/test_update_check.py
   smoke-windows:
     runs-on: windows-latest
     steps:

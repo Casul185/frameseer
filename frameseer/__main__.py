@@ -339,6 +339,10 @@ def main(argv=None) -> int:
         print(voice.GREETING)
         parser.print_help()
         return 0
+    # Passive, best-effort update notice (not on --help/--version, which argparse
+    # handles before we get here). Fail-silent; never delays the real command past 2s.
+    from . import update_check
+    update_check.notify_if_update_available(__version__)
     handler = _DISPATCH.get(args.command)
     if handler is None:
         parser.print_help()
